@@ -40,7 +40,7 @@ const newSith = () => {
 
 const listSith = () => {
     let output.name = '';
-    forEach((darth) => output.name += `Darth ${darth.name} (${darth.derivation})<br><sub>${newCanonicityNote(darth.canonicity)}</sub><br>`;
+    forEach((darth) => output.name += `Darth ${darth.name} (${darth.derivation})<br><sub>${newCanonicityNote(darth.canonicity)}</sub><br>`);
     return output;
 }
 
