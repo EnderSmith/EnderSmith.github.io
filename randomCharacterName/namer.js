@@ -42,7 +42,7 @@ const listSith = () => {
     let output = {};
     output.name = '';
     output.class = 'darth';
-    Object.values(darths).forEach((darth) => output.name += `Darth ${darth.name}<br>(${darth.derivation})${darth.canonicity ? `<br><sub>(${newCanonicityNote(darth.canonicity)})</sub>` : ''}<br><br>`);
+    Object.values(darths).forEach((darth) => output.name += `Darth ${darth.name}<br><i style="font-weight: 'regular'">(${darth.derivation})</i>${darth.canonicity ? `<br><sub>(${newCanonicityNote(darth.canonicity)})</sub>` : ''}<br><br>`);
     return output;
 }
 
