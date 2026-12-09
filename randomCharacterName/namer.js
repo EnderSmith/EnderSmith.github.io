@@ -444,6 +444,7 @@ document.getElementById('newJedi').addEventListener('click', () => newName(newJe
 document.getElementById('newChiss').addEventListener('click', () => newName(newChiss));
 document.getElementById('newRodian').addEventListener('click', () => newName(newRodian));
 document.getElementById('newWookiee').addEventListener('click', () => newName(newWookiee2));
+document.getElementById('listSith').addEventListener('click', () => newName(listSith));
 // document.getElementById('newSullustan').addEventListener('click', () => newName(newSullustan));
 document.getElementById('clear').addEventListener('click', () => clearPage());
 document.addEventListener('keydown', (event) => {
