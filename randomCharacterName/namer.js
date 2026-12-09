@@ -41,7 +41,8 @@ const newSith = () => {
 const listSith = () => {
     let output = {};
     output.name = '';
-    forEach((darth) => output.name += `Darth ${darth.name} (${darth.derivation})<br><sub>${newCanonicityNote(darth.canonicity)}</sub><br>`);
+    output.class = 'darth';
+    darths.forEach((darth) => output.name += `Darth ${darth.name} (${darth.derivation})<br><sub>${newCanonicityNote(darth.canonicity)}</sub><br>`);
     return output;
 }
 
@@ -396,9 +397,9 @@ const newName = (callback) => {
     let output = callback();
     let card = `
         <div
-            class="card ${output.class}
+            class="card ${output.class}"
             title=""
-        ">
+        >
             <div class="name">
                 ${output.jediRank ? `${output.jediRank} ` : ''}
                 ${output.darth ? `${output.darth} ` : ''}
