@@ -39,8 +39,9 @@ const newSith = () => {
 }
 
 const listSith = () => {
-    let everyname = '';
-    forEach((darth) => everyname += `Darth ${darth.name} | ${newCanonicityNote(darth.canonicity)} | etym: ${darth.etymology}`;
+    let output.name = '';
+    forEach((darth) => output.name += `Darth ${darth.name} (${darth.derivation})<br><sub>${newCanonicityNote(darth.canonicity)}</sub><br>`;
+    return output;
 }
 
 const newObiWan = () => {
