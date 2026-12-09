@@ -38,6 +38,11 @@ const newSith = () => {
     return output;
 }
 
+const listSith = () => {
+    let everyname = '';
+    forEach((darth) => everyname += `Darth ${darth.name} | ${newCanonicityNote(darth.canonicity)} | etym: ${darth.etymology}`;
+}
+
 const newObiWan = () => {
     let dice = newDice(20, true);
     let dice2 = newDice(20, true);
